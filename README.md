@@ -1,5 +1,4 @@
 ### Marion Moranetz
-San Francisco
 
 Four things I found by measuring what usually gets argued about.
 
