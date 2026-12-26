@@ -22,10 +22,10 @@ Planned: 400 decisions over 12 weeks.
 
 ### Other instruments
 
-- [mechanism-detector](https://github.com/Moranetz/mechanism-detector) — names which psychological mechanism an AI conversation is running, turn by turn. Labels manipulation and has no generation endpoint.
-- [pam1-bandit](https://github.com/Moranetz/pam1-bandit) — a fruit-fly mushroom-body model playing a slot machine, and a sweep for which payout schedule hooks it hardest.
-- [lsm-discovery](https://github.com/Moranetz/lsm-discovery) — measures how closely two people's small words match in a conversation. Not yet tested on real conversations.
-- [clearframe-public](https://github.com/Moranetz/clearframe-public) — names the persuasion techniques in a headline and steelmans both sides without ideology labels.
+- [mechanism-detector](https://github.com/Moranetz/mechanism-detector) names which psychological mechanism an AI conversation is running, turn by turn. Labels manipulation and has no generation endpoint.
+- [pam1-bandit](https://github.com/Moranetz/pam1-bandit) is a fruit-fly mushroom-body model playing a slot machine, and a sweep for which payout schedule hooks it hardest.
+- [lsm-discovery](https://github.com/Moranetz/lsm-discovery) measures how closely two people's small words match in a conversation. Not yet tested on real conversations.
+- [clearframe-public](https://github.com/Moranetz/clearframe-public) names the persuasion techniques in a headline and steelmans both sides without ideology labels.
 
 ### Shipped
 
