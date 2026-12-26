@@ -14,8 +14,8 @@ The standard false-passes dark interfaces. One file, no dependencies, and `--sel
 Assessment 001 carries two adverse findings and no composite score, because only one of six criteria was settleable from public evidence.
 [cognitive-attack-surface](https://github.com/Moranetz/cognitive-attack-surface)
 
-**I designed a four-arm trial of my own cold-outreach openers and wrote the plan down before starting. It hasn't started yet.**
-Planned: 400 decisions over 12 weeks.
+**My plan for testing four cold-email openers had about a one in six chance of finding the difference I was looking for.**
+I'd written down 85%. The calculator I made after finding the mistake works for anyone's cold emails. Put in two reply rates and it says how often you'd spot the better opener. The test itself hasn't started.
 [sales-instrument](https://github.com/Moranetz/sales-instrument)
 
 ---
