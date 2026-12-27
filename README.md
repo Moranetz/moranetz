@@ -33,6 +33,6 @@ This is a list of twelve ways products influence people, each with a yes-or-no c
 
 ### iPhone apps
 
-I write these on my own in SwiftUI. [weight-and-watt](https://github.com/Moranetz/weight-and-watt) works out what you burn from what you ate and how your weight moved. [WeighIt](https://github.com/Moranetz/WeighIt) helps you compare explanations, and it won't name a leader until you've checked the evidence.
+These are built in SwiftUI. [weight-and-watt](https://github.com/Moranetz/weight-and-watt) works out what you burn from what you ate and how your weight moved. [WeighIt](https://github.com/Moranetz/WeighIt) helps you compare explanations, and it won't name a leader until you've checked the evidence.
 
 [Selected work →](https://moranetz.github.io/selected-work/)
