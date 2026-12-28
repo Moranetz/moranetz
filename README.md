@@ -4,7 +4,7 @@
 
 - [Who should I email first?](https://moranetz.github.io/who-to-email-first/) takes your round and picks five funds to write to, out of 146. It also shows which ones probably won't invest, and why. ([code](https://github.com/Moranetz/who-to-email-first))
 - [Before you charge anyone](https://github.com/Moranetz/poseprompter-stripe-teardown) is what I got wrong when I added payments to my own app, with a small tool that looks for the same mistakes in your code.
-- [How nine software companies sell](https://github.com/Moranetz/gtm-teardowns) is read from the outside. Agave sells to contractors, and contractors name their accounting software in their job ads.
+- [How nine software companies sell](https://github.com/Moranetz/gtm-teardowns) is what I could tell from the outside about who buys from each one. In December I tested the signs I'd picked in June, and most failed.
 
 ### Things I got wrong, or had to check
 
